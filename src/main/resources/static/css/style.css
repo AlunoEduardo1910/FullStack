@@ -1,0 +1,161 @@
+/* src/main/resources/static/css/style.css */
+
+/* Reset simples e tipografia */
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  background: #ef036c;
+  color: #222;
+  height: 100vh;
+  background-image: url(./images/background-img.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Container centralizado */
+.container {
+  max-width: 960px;
+  margin: 36px auto;
+  padding: 24px;
+  background: linear-gradient(#31ec56, #ee72f8);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(20,30,50,0.5);
+}
+
+/* Cabeçalho */
+.logotipo{
+  height: 80px;
+}
+
+.titulo{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-right: 80px;
+}
+
+header p{
+  font-size: 18px;
+  margin-top: 20px;
+  color: #333; 
+}
+
+header h1 { 
+  margin: 0 0 6px 0; 
+  display: flex;
+  justify-content: center;
+  color: #ee72f8;
+}
+
+
+/* Form Section */
+.form-section {
+  margin-bottom: 22px;
+}
+.form-section form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.form-section label { display: block; font-size: 0.9rem; margin-bottom: 4px; color: #333; }
+.form-section input[type="text"],
+.form-section input[type="email"],
+.form-section input[type="tel"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d2d8de;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.form-section h2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#candidato-form{
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Faz o campo de email ocupar duas colunas */
+
+
+/* Botões */
+.buttons {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-top: 6px;
+}
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+#btn-salvar { background: #13862a; color: white; }
+#btn-salvar:hover{background: #64df7c; color: black;}
+#btn-limpar { background: #e0e0e0; color: #222; }
+#btn-limpar:hover {background: #ee72f8; color: white;}
+
+/* Tabela */
+.list-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.list-section h2{
+  color: #31ec56;
+}
+
+.list-section th, .list-section td {
+  color: #31ec56;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef1f4;
+  font-size: 0.95rem;
+}
+.list-section tbody tr:hover { background: #fbfdff; }
+.actions button {
+  margin-right: 6px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: none;
+}
+
+.list-section tbody tr:nth-child(odd) {
+  background-color: rgba(238, 114, 248, 0.35); /* rosa translúcido suave */
+}
+
+.list-section tbody tr:nth-child(even) {
+  background-color: rgba(49, 236, 86, 0.25); /* verde translúcido leve */
+}
+
+.list-section tbody tr:hover {
+  background-color: rgba(241, 189, 245, 0.699);
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+.actions .edit { background: #13862a; color: white; } /* cor amigável para editar */
+.edit:hover {background: #64df7c; color: black;}
+.actions .delete { background: #f11f1b; color: white; }
+.delete:hover{background: #f36866; color: white;}
+
+/* Mensagem quando vazio */
+.muted { color: #777; margin-top: 10px; }
+
+/* Responsivo: form em uma coluna em telas pequenas */
+@media (max-width: 640px) {
+  .form-section form { grid-template-columns: 1fr; }
+  #email { grid-column: auto; }
+}
