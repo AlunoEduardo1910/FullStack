@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1> Nexo - Gerenciador de Tarefas 📑</h1>
+            <!-- <small>Melhor que qualquer agenda</small> -->
+        </header>
+        <section class="new-task">
+            <form id="taskForm">
+                <input id="title" name="title" placeholder="Título da tarefa" required />
+                <input id="description" name="description" placeholder="Descrição" />
+                <button type="submit" class="btn primary">Adicionar</button>
+            </form>
+        </section>
+        <section class="filters">
+            <button id="filterAll" class="filter active">Todas</button>
+            <button id="filterOpen" class="filter">Abertas</button>
+            <button id="filterDone" class="filter">Concluídas</button>
+            <input id="search" placeholder="Buscar por título..." />
+        </section>
+        <section id="tasksList" class="tasks-list">
+            <!-- Tarefas renderizadas aqui -->
+        </section>
+        <footer>
+            <!-- <small>API: <code>/api/tasks</code></small> -->
+        </footer>
+    </main>
+    <!-- Modal simples para editar -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <button id="closeModal" class="close">×</button>
+            <h3>Editar tarefa</h3>
+            <form id="editForm">
+                <input id="editTitle" name="title" required />
+                <input id="editDescription" name="description" />
+                <div class="modal-actions">
+                    <button type="submit" class="btn primary">Salvar</button>
+                    <button type="button" id="cancelEdit" class="btn">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
